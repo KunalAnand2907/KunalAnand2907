@@ -287,7 +287,7 @@ timeline
     <td width="50%">
       <h2>💰 $3M+</h2>
       <strong>Business Cost Avoidance</strong><br/>
-      <sub>EXL · Enterprise Analytics</sub>
+      <sub>EXL · [CVS Health] · Retail Business Operations (10,000+ Stores & E-commerce)</sub>
     </td>
     <td width="50%">
       <h2>🏬 10,000+</h2>
